@@ -1,0 +1,56 @@
+.logo {
+  height: 200px;   
+  width: 200px;    
+  margin: 20px 20px; 
+  display: block;
+  margin:auto;
+
+}
+
+body{
+
+background-color: #2d2d2d;
+font-family: sans-serif;
+}
+
+.BackBu{
+
+ display: flex;
+  flex-direction: column;  
+  gap: 10px;              
+  position: absolute;
+  left: 20px;
+  top: 20px;
+}
+
+.back {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-align: center;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.back-BackBu {
+  background-color: #d4a77b; 
+  color: #1e1e1e;
+}
+
+.back-BackBu:hover {
+  background-color: #b98a5d; 
+  color: black;
+}
+
+.form{
+
+display: flex;
+flex-direction: column;
+  gap: 10px;              
+  position: absolute;
+  left: 680px;
+  top: 300px;
+
+}

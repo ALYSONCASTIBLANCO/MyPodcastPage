@@ -1,0 +1,238 @@
+.logo {
+  height: 200px;   
+  width: 200px;    
+  margin: 20px 20px; 
+  display: block;
+  margin:auto;
+
+}
+
+
+body{
+
+background-color: #2d2d2d;
+font-family: sans-serif;
+}
+
+Main {
+
+color: white;
+
+}
+
+.top-buttons {
+  display: flex;
+  flex-direction: column;  
+  gap: 10px;              
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+
+.btn {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-align: center;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+/* Botón login */
+.btn-login {
+  background-color: #d4a77b; 
+  color: #1e1e1e;
+}
+
+.btn-login:hover {
+  background-color: #b98a5d; 
+  color: black;
+}
+
+/* Botón donate */
+.btn-donate {
+  background-color: #592a2a; 
+  color: white;
+}
+
+.btn-donate:hover {
+  background-color: #941f16; 
+  transform: scale(1.05);   
+}
+
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2b2b2b; 
+  padding: 8px 12px;
+  border-left: 3px solid #d4a77b; 
+  width: fit-content;
+  margin: 10px;
+}
+
+.menu label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #d4a77b; 
+  margin-right: 8px;
+}
+
+.menu select {
+  background-color: #1f1f1f; 
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;  
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+
+.menu {
+  position: relative;
+}
+
+.menu::after {
+  content: "▼";
+  position: absolute;
+  right: 15px;
+  color: #d4a77b;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+
+.sc{
+  margin-left: 60px;  
+
+}
+
+.scloud {
+
+  text-decoration: none;
+  font-size: 16px;
+  padding: 7px 16px;
+  border-radius: 3px;
+  text-align: center;
+  display: inline-block;
+  background-color: white;
+  color: #1e1e1e;
+  transition: all 0.3s ease;
+}
+
+.scloud:hover {
+
+background-color: grey; 
+  color: white;
+
+}
+
+.sclogo{
+
+  height: 70px;   
+  width: 80px;    
+  
+
+}
+
+.intro {
+
+  text-align: justify;
+  line-height: 1.6; 
+  margin-left: 60px;  
+  margin-right: 60px;
+}
+
+.title {
+
+margin-left: 50px;
+margin-bottom: 30px;
+
+}
+
+.show {
+  display: block;
+}
+
+.btn {
+  background: #d3a67b;
+  color: #1f1f1f !important;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+hr {
+  border: none;          /* elimina borde por defecto */
+  height: 1px;           /* grosor de la línea */
+  background: white;      /* color */
+  margin: 40px 0;        /* 40px arriba y abajo, 0 a los lados */
+}
+
+.OE{
+
+text-align: justify;
+  line-height: 1.6; 
+  margin-left: 60px;  
+  margin-right: 60px;
+
+
+}
+
+.team {
+  background-color: #2b2b2b;  
+  text-align: justify;
+  line-height: 1.6; 
+  margin-left: 60px;  
+  margin-right: 60px;
+}
+
+
+
+.team-members {
+  display: flex;          
+  gap: 60px;              
+}
+
+.member {
+  text-align: left;
+}
+
+.member strong {
+  display: block;         
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 3px;
+}
+
+.member p {
+  font-size: 16px;
+  color: #cfcfcf;      
+  margin: 0;
+}
+
+
+.newsletter{
+
+text-align: justify;
+  margin-left: 60px;  
+  margin-right: 60px;
+
+}
+
+.ft{
+
+text-align: justify;
+  margin-left: 60px;  
+  margin-right: 60px;
+
+}
+
